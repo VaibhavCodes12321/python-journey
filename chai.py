@@ -1,0 +1,5 @@
+chai_number=input("how many tea in a day? ")
+chai_cost=input("what is the cost per cup? ")
+chai_number=int(chai_number)
+chai_cost=int(chai_cost)
+print(f"total cost is {chai_cost*chai_number*30}")
