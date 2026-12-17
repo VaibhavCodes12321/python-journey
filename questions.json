@@ -1,4 +1,10 @@
 [
-  {"question": "Samvidhan kab lagu hua?", "answer": "1950"},
-  {"question": "Bharat ke pehle rashtrapati?", "answer": "rajendra prasad"},  {"question": "Bharat ke pehle home minister?", "answer": "Sardar Vallabh Bhai Patel"}
+  {
+    "question": "Which article of the Indian Constitution provides for the Governor of a state to be appointed by the President?",
+    "answer": "article 155"
+  },
+  {
+    "question": "Who presides over the joint sitting of the two Houses of Parliament?",
+    "answer": "speaker"
+  }
 ]
